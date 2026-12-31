@@ -431,7 +431,6 @@
         <p class="small">The 45 assembly programs are locally authored tests based on the published specification. They are not the instructor's original or official test suite.</p>
 
         <p>The implementation includes an assembler and reference simulator, self-checking RTL unit benches, a 45-program locally authored conformance suite, and a browser dashboard that compiles and runs the actual RTL through Icarus Verilog. A required memory-mapped SPI master is integrated in a separate wrapper so the baseline top-level interface remains intact.</p>
-        <div class="callout"><strong>Verification scope.</strong> The recorded results cover RTL simulation, self-checking benches, conformance programs, dashboard tests, lint and generic synthesis in this repository. No physical FPGA, external SPI device, or official instructor test suite was used for these results.</div>
         <p>This report explains the baseline processor before its SPI extension: the 8-bit Harvard-style datapath, 16-bit ISA, I/O port scope, state-by-state instruction execution, then the SPI controller and verification. Generic feedback about other groups' MAC/NN, FPU, DDS, JTAG, UART-pin hardware, or pipeline designs is not presented as DSD-8 functionality. This implementation is multi-cycle and does not contain a pipeline.</p>
 
         <h3>Project objectives</h3>
